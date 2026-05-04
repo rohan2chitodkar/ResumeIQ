@@ -1,0 +1,81 @@
+.page { display: flex; flex-direction: column; gap: 2rem; }
+
+.welcome {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: #fff;
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcomeText { display: flex; flex-direction: column; gap: 8px; }
+.welcome h1 { font-size: 1.6rem; font-weight: 700; }
+.welcome p { opacity: 0.85; font-size: 0.95rem; }
+.welcomeIcon { font-size: 4rem; opacity: 0.3; }
+
+.ctaBtn {
+  display: inline-block;
+  margin-top: 8px;
+  background: #fff;
+  color: #4f46e5;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  width: fit-content;
+  transition: opacity 0.15s;
+}
+.ctaBtn:hover { opacity: 0.9; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+
+.stat {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex; flex-direction: column; gap: 4px;
+}
+
+.statVal { font-size: 2.2rem; font-weight: 800; color: #0f172a; }
+.statLabel { font-size: 0.8rem; color: #94a3b8; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.recent {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.sectionHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; }
+.sectionHeader h2 { font-size: 1rem; font-weight: 600; color: #0f172a; }
+.sectionHeader a { font-size: 0.85rem; color: #4f46e5; }
+
+.empty { color: #94a3b8; font-size: 0.9rem; }
+
+.emptyState {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 2rem; color: #64748b;
+}
+.emptyState span { font-size: 2.5rem; }
+.emptyState p { font-size: 0.95rem; }
+
+.list { display: flex; flex-direction: column; gap: 2px; }
+
+.row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 12px; border-radius: 8px; transition: background 0.1s;
+}
+.row:hover { background: #f8fafc; }
+
+.rowLeft { display: flex; align-items: center; gap: 10px; }
+.fileIcon { font-size: 1.25rem; }
+.rowName { font-size: 0.9rem; font-weight: 500; color: #1e293b; }
+.rowDate { font-size: 0.78rem; color: #94a3b8; }
+
+.scoreBadge {
+  font-size: 0.85rem; font-weight: 700;
+  padding: 5px 14px; border-radius: 999px;
+}

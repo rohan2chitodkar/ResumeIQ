@@ -1,0 +1,29 @@
+# Maven
+ResumeIQ_Backend/target/
+ResumeIQ_Backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# Node
+ResumeIQ_Frontend/node_modules/
+ResumeIQ_Frontend/dist/
+ResumeIQ_Frontend/.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Uploads folder
+ResumeIQ_Backend/uploads/
+
+# Sensitive files - NEVER upload these
+ResumeIQ_Backend/src/main/resources/application.properties
+
+# OS files
+.DS_Store
+desktop.ini
+Thumbs.db

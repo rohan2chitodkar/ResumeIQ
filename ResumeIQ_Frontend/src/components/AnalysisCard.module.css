@@ -1,0 +1,31 @@
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.fileInfo { display: flex; flex-direction: column; gap: 6px; }
+.filename { font-weight: 700; font-size: 1.05rem; color: #0f172a; }
+.date { font-size: 0.82rem; color: #94a3b8; }
+
+.feedback h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #4f46e5; margin-bottom: 8px; font-weight: 600; }
+.feedback p { font-size: 0.95rem; color: #334155; line-height: 1.7; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.section h4 { font-size: 0.85rem; font-weight: 600; margin-bottom: 10px; color: #374151; }
+.section ul { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+
+.gap, .suggestion {
+  font-size: 0.875rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  line-height: 1.5;
+}
+.gap { background: #fff7ed; color: #9a3412; border-left: 3px solid #f97316; }
+.suggestion { background: #f0fdf4; color: #14532d; border-left: 3px solid #22c55e; }
